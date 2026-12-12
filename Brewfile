@@ -22,4 +22,5 @@ cask "iterm2"
 cask "stats"
 # Open-source code editor
 cask "visual-studio-code"
-vscode "anthropic.claude-code"
+# Multiplayer code editor
+cask "zed"
