@@ -23,7 +23,11 @@ if [ "$OS" = "Darwin" ]; then
     fi
   fi
 
-  brew install fzf eza bat ripgrep starship tmux chezmoi vivid
+  # chezmoi だけ先に入れる。残りは chezmoi apply 時に Brewfile から brew bundle で入る
+  # (.chezmoiscripts/run_onchange_before_darwin-brew-bundle.sh.tmpl)
+  if ! command -v chezmoi >/dev/null 2>&1; then
+    brew install chezmoi
+  fi
 elif [ "$OS" = "Linux" ]; then
   # Linux / WSL
   sudo apt update

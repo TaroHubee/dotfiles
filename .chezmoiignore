@@ -1,0 +1,4 @@
+# ホームディレクトリに配置しないファイル
+Brewfile
+install.sh
+README.md
